@@ -1,0 +1,5 @@
+{
+  "name": "salesmen chatbot",
+  "description": "A comprehensive Supabase database management dashboard featuring real-time REST request visualization, full CRUD control, and AI-powered query assistance.",
+  "requestFramePermissions": []
+}
